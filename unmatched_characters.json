@@ -1,0 +1,947 @@
+[
+  {
+    "character_name": "BoCo (T&F)",
+    "basis_model": "BR Class 28",
+    "source_page": "BoCo (T&F)"
+  },
+  {
+    "character_name": "Billy",
+    "basis_model": "Manning Wardle L Class",
+    "source_page": "Billy"
+  },
+  {
+    "character_name": "Arthur",
+    "basis_model": "LMS Ivatt Class 2MT Tank",
+    "source_page": "Arthur"
+  },
+  {
+    "character_name": "Bertram",
+    "basis_model": "Ffestiniog Railway Small England",
+    "source_page": "Bertram"
+  },
+  {
+    "character_name": "'Arry and Bert",
+    "basis_model": "BR Class 08",
+    "source_page": "'Arry and Bert"
+  },
+  {
+    "character_name": "Bert (T&F)",
+    "basis_model": "R&ER No. 3 River Irt",
+    "source_page": "Bert (T&F)"
+  },
+  {
+    "character_name": "Bash and Dash",
+    "basis_model": "Bear Harbor Lumber Company No. 1",
+    "source_page": "Bash and Dash"
+  },
+  {
+    "character_name": "Belle",
+    "basis_model": "BR Standard 4MT Tank",
+    "source_page": "Belle"
+  },
+  {
+    "character_name": "Caitlin",
+    "basis_model": "B&O P-7a",
+    "source_page": "Caitlin"
+  },
+  {
+    "character_name": "Axel",
+    "basis_model": "NMBS/SNCB Type 12",
+    "source_page": "Axel"
+  },
+  {
+    "character_name": "Carlos",
+    "basis_model": "N. de M. GR-3",
+    "source_page": "Carlos"
+  },
+  {
+    "character_name": "Big Mickey",
+    "basis_model": "USN 20t Tower Crane",
+    "source_page": "Big Mickey"
+  },
+  {
+    "character_name": "Beau",
+    "basis_model": "Virginia & Truckee No. 12 \"Genoa\"",
+    "source_page": "Beau"
+  },
+  {
+    "character_name": "An An and Yin-Long",
+    "basis_model": "LB&SCR Stroudley coaches",
+    "source_page": "An An and Yin-Long"
+  },
+  {
+    "character_name": "Aubrey and Aiden",
+    "basis_model": "Pullman Parlour Cars",
+    "source_page": "Aubrey and Aiden"
+  },
+  {
+    "character_name": "Brenda",
+    "basis_model": "Caterpillar D9H",
+    "source_page": "Brenda"
+  },
+  {
+    "character_name": "Annie and Clarabel (T&F)",
+    "basis_model": "LBSC Stroudley Coaches",
+    "source_page": "Annie and Clarabel (T&F)"
+  },
+  {
+    "character_name": "Ashima (T&F)",
+    "basis_model": "NMR X class",
+    "source_page": "Ashima (T&F)"
+  },
+  {
+    "character_name": "Bill and Ben (T&F)",
+    "basis_model": "Bagnall 0-4-0STs \"Alfred\" and \"Judy\"",
+    "source_page": "Bill and Ben (T&F)"
+  },
+  {
+    "character_name": "Beresford (T&F)",
+    "basis_model": "Stothert & Pitt Rolling Gantry Crane",
+    "source_page": "Beresford (T&F)"
+  },
+  {
+    "character_name": "Big City Engine (T&F)",
+    "basis_model": "LMS Patriot Class",
+    "source_page": "Big City Engine (T&F)"
+  },
+  {
+    "character_name": "Diesel (T&F)",
+    "basis_model": "BR Class 08",
+    "source_page": "Diesel (T&F)"
+  },
+  {
+    "character_name": "Duke (T&F)",
+    "basis_model": "FR No. 2 Prince",
+    "source_page": "Duke (T&F)"
+  },
+  {
+    "character_name": "City of Truro (T&F)",
+    "basis_model": "GWR 3700 Class No.3440 City of Truro",
+    "source_page": "City of Truro (T&F)"
+  },
+  {
+    "character_name": "Diesel 10",
+    "basis_model": "BR Class 42 \"Warship\"",
+    "source_page": "Diesel 10"
+  },
+  {
+    "character_name": "Dennis",
+    "basis_model": "BR 11001",
+    "source_page": "Dennis"
+  },
+  {
+    "character_name": "Derek",
+    "basis_model": "BR Class 17",
+    "source_page": "Derek"
+  },
+  {
+    "character_name": "Charlie",
+    "basis_model": "Manning Wardle L Class",
+    "source_page": "Charlie"
+  },
+  {
+    "character_name": "Dart",
+    "basis_model": "Bagnall No. 3207 Leys",
+    "source_page": "Dart"
+  },
+  {
+    "character_name": "Den",
+    "basis_model": "4DH Sentinel Diesel-Hydraulic",
+    "source_page": "Den"
+  },
+  {
+    "character_name": "Connor",
+    "basis_model": "NYC J-3a Hudson",
+    "source_page": "Connor"
+  },
+  {
+    "character_name": "Edith",
+    "basis_model": "SAR Class 400",
+    "source_page": "Edith"
+  },
+  {
+    "character_name": "Carly (T&F)",
+    "basis_model": "Four-link portal harbour crane",
+    "source_page": "Carly (T&F)"
+  },
+  {
+    "character_name": "Dexter",
+    "basis_model": "LBSC Stroudley Brake Coach",
+    "source_page": "Dexter"
+  },
+  {
+    "character_name": "Carter",
+    "basis_model": "Stothert & Pitt Rolling Gantry Crane",
+    "source_page": "Carter"
+  },
+  {
+    "character_name": "Cassia",
+    "basis_model": "Four-link portal harbour crane",
+    "source_page": "Cassia"
+  },
+  {
+    "character_name": "Edward (T&F)",
+    "basis_model": "FR 21/K2 class",
+    "source_page": "Edward (T&F)"
+  },
+  {
+    "character_name": "Duck (T&F)",
+    "basis_model": "GWR 5700 Class",
+    "source_page": "Duck (T&F)"
+  },
+  {
+    "character_name": "Duncan (T&F)",
+    "basis_model": "TR No. 6 Douglas",
+    "source_page": "Duncan (T&F)"
+  },
+  {
+    "character_name": "Donald and Douglas (T&F)",
+    "basis_model": "Caledonian Railway Class 652",
+    "source_page": "Donald and Douglas (T&F)"
+  },
+  {
+    "character_name": "Class 40 (T&F)",
+    "basis_model": "BR Class 40",
+    "source_page": "Class 40 (T&F)"
+  },
+  {
+    "character_name": "Darcy (T&F)",
+    "basis_model": "Roadheader STR",
+    "source_page": "Darcy (T&F)"
+  },
+  {
+    "character_name": "Harvey",
+    "basis_model": "D\u00fcbs Crane Tank No. 4101",
+    "source_page": "Harvey"
+  },
+  {
+    "character_name": "Freddie",
+    "basis_model": "North Wales Narrow Gauge Railway Russell",
+    "source_page": "Freddie"
+  },
+  {
+    "character_name": "Fergus",
+    "basis_model": "Aveling & Porter TJ \"Blue Circle\"",
+    "source_page": "Fergus"
+  },
+  {
+    "character_name": "Hector",
+    "basis_model": "ICI Hopper Wagon",
+    "source_page": "Hector"
+  },
+  {
+    "character_name": "Flora",
+    "basis_model": "TBD}}Flora is a little bright yellow steam tram who works for Sodor Tramways.",
+    "source_page": "Flora"
+  },
+  {
+    "character_name": "Hank",
+    "basis_model": "PRR Class K4s",
+    "source_page": "Hank"
+  },
+  {
+    "character_name": "Ferdinand",
+    "basis_model": "Climax Class C",
+    "source_page": "Ferdinand"
+  },
+  {
+    "character_name": "Gator",
+    "basis_model": "[https://locomotive.fandom.com/wiki/FC_Norte_y_Nordeste_Steam-motor Colombian Steam Motor]",
+    "source_page": "Gator"
+  },
+  {
+    "character_name": "Glynn",
+    "basis_model": "[https://preservedbritishsteamlocomotives.com/head-wrightson-co-no-1-coffee-pot-0-4-0vbt/ Head Wrightson & Co Ltd. Type 1 \"Coffee Pot No. 1\"]",
+    "source_page": "Glynn"
+  },
+  {
+    "character_name": "Gina",
+    "basis_model": "FNM Class 200",
+    "source_page": "Gina"
+  },
+  {
+    "character_name": "Frieda",
+    "basis_model": "DB Class 10",
+    "source_page": "Frieda"
+  },
+  {
+    "character_name": "Etienne",
+    "basis_model": "SNCF BB 9004",
+    "source_page": "Etienne"
+  },
+  {
+    "character_name": "Frankie",
+    "basis_model": "[https://locomotive.fandom.com/wiki/Hudswell_Clarke_No._4002_Arundel_Castle MSC No. 4002 Arundel Castle]",
+    "source_page": "Frankie"
+  },
+  {
+    "character_name": "Hannah",
+    "basis_model": "GER Wisbech and Upwell Tramway 4-wheel coach",
+    "source_page": "Hannah"
+  },
+  {
+    "character_name": "Green Express Coaches",
+    "basis_model": "Southern Railway Maunsell Coaches",
+    "source_page": "Green Express Coaches"
+  },
+  {
+    "character_name": "Ester",
+    "basis_model": "IHI 35N2 Mini Excavator",
+    "source_page": "Ester"
+  },
+  {
+    "character_name": "Gustavo",
+    "basis_model": "EF-4 Little Joe",
+    "source_page": "Gustavo"
+  },
+  {
+    "character_name": "Gabriela",
+    "basis_model": "Baroneza II",
+    "source_page": "Gabriela"
+  },
+  {
+    "character_name": "Fernando",
+    "basis_model": "BR Class 08",
+    "source_page": "Fernando"
+  },
+  {
+    "character_name": "Emily (T&F)",
+    "basis_model": "GNR 1003 Stirling Single",
+    "source_page": "Emily (T&F)"
+  },
+  {
+    "character_name": "Gordon (T&F)",
+    "basis_model": "LNER Class A1 Pacific",
+    "source_page": "Gordon (T&F)"
+  },
+  {
+    "character_name": "Flying Scotsman (T&F)",
+    "basis_model": "LNER Class A3 4472 Flying Scotsman",
+    "source_page": "Flying Scotsman (T&F)"
+  },
+  {
+    "character_name": "Max and Monty",
+    "basis_model": "Scammell Mountaineer dump trucks",
+    "source_page": "Max and Monty"
+  },
+  {
+    "character_name": "Hiro (T&F)",
+    "basis_model": "JNR Class D51",
+    "source_page": "Hiro (T&F)"
+  },
+  {
+    "character_name": "James' Trucks",
+    "basis_model": "BR 7 and 8 plank end-door open wagons",
+    "source_page": "James' Trucks"
+  },
+  {
+    "character_name": "Hee-Haw",
+    "basis_model": "Swansboro Land and Lumber Railroad's steam donkey",
+    "source_page": "Hee-Haw"
+  },
+  {
+    "character_name": "Luke",
+    "basis_model": "[https://locomotive.fandom.com/wiki/Peter_Pan Kerr Stuart \"Wren\" Class No. 4256 Peter Pan]",
+    "source_page": "Luke"
+  },
+  {
+    "character_name": "Marion",
+    "basis_model": "Marion Model 40",
+    "source_page": "Marion"
+  },
+  {
+    "character_name": "Logan",
+    "basis_model": "S&DJR Sentinels",
+    "source_page": "Logan"
+  },
+  {
+    "character_name": "Judy and Jerome",
+    "basis_model": "Cowans Sheldon 30 ton breakdown cranes",
+    "source_page": "Judy and Jerome"
+  },
+  {
+    "character_name": "Ivan",
+    "basis_model": "TGM23",
+    "source_page": "Ivan"
+  },
+  {
+    "character_name": "Hurricane",
+    "basis_model": "GER Class A55 \"Decapod\"",
+    "source_page": "Hurricane"
+  },
+  {
+    "character_name": "Lexi",
+    "basis_model": "NPCRR No. 21 Thomas Stetson",
+    "source_page": "Lexi"
+  },
+  {
+    "character_name": "Hong-Mei",
+    "basis_model": "[https://en.m.wikipedia.org/wiki/China_Railways_GJ China Railways GJ]",
+    "source_page": "Hong-Mei"
+  },
+  {
+    "character_name": "Kwaku",
+    "basis_model": "EAR 59 class",
+    "source_page": "Kwaku"
+  },
+  {
+    "character_name": "Kobe",
+    "basis_model": "WWII USN 20t Tower Crane",
+    "source_page": "Kobe"
+  },
+  {
+    "character_name": "Lei",
+    "basis_model": "LNER Diagram 102 12 ton van",
+    "source_page": "Lei"
+  },
+  {
+    "character_name": "Lorenzo",
+    "basis_model": "FS Class 743",
+    "source_page": "Lorenzo"
+  },
+  {
+    "character_name": "Kenji (T&F)",
+    "basis_model": "0 series Shinkansen",
+    "source_page": "Kenji (T&F)"
+  },
+  {
+    "character_name": "Marcia and Marcio",
+    "basis_model": "ABPF No. 215 Maria Fuma\u00e7a",
+    "source_page": "Marcia and Marcio"
+  },
+  {
+    "character_name": "Little Giant",
+    "basis_model": "FR No. 12 David Lloyd George",
+    "source_page": "Little Giant"
+  },
+  {
+    "character_name": "Henry (T&F)",
+    "basis_model": "LMS Stanier Class 5 \"Black Five\"",
+    "source_page": "Henry (T&F)"
+  },
+  {
+    "character_name": "James (T&F)",
+    "basis_model": "L&YR Class 28",
+    "source_page": "James (T&F)"
+  },
+  {
+    "character_name": "Mavis (T&F)",
+    "basis_model": "BR Class 04",
+    "source_page": "Mavis (T&F)"
+  },
+  {
+    "character_name": "Henrietta (T&F)",
+    "basis_model": "GER Wisbech and Upwell Tramway 4-wheel coach",
+    "source_page": "Henrietta (T&F)"
+  },
+  {
+    "character_name": "Liam",
+    "basis_model": "H.K. Porter 1912 narrow gauge compressed air locomotive",
+    "source_page": "Liam"
+  },
+  {
+    "character_name": "Peter Sam (T&F)",
+    "basis_model": "TR No. 4 Edward Thomas",
+    "source_page": "Peter Sam (T&F)"
+  },
+  {
+    "character_name": "Mighty Mac",
+    "basis_model": "Ffestiniog Railway Double Fairlie",
+    "source_page": "Mighty Mac"
+  },
+  {
+    "character_name": "Murdoch",
+    "basis_model": "BR Standard Class 9F",
+    "source_page": "Murdoch"
+  },
+  {
+    "character_name": "Ned",
+    "basis_model": "Brownings Steam Shovel",
+    "source_page": "Ned"
+  },
+  {
+    "character_name": "Old Slow Coach",
+    "basis_model": "GWR Diagram E39 TRI brake coach (Falmouth Coupe)",
+    "source_page": "Old Slow Coach"
+  },
+  {
+    "character_name": "M\u00e4rklin Engine",
+    "basis_model": "DRG Class 80",
+    "source_page": "M\u00e4rklin Engine"
+  },
+  {
+    "character_name": "Ol' Wheezy",
+    "basis_model": "American Hoist and Derrick Steam Log Loader",
+    "source_page": "Ol' Wheezy"
+  },
+  {
+    "character_name": "Owen",
+    "basis_model": "Dinorwic Slate Quarry incline",
+    "source_page": "Owen"
+  },
+  {
+    "character_name": "Norman",
+    "basis_model": "BR 11001",
+    "source_page": "Norman"
+  },
+  {
+    "character_name": "Paxton",
+    "basis_model": "BR Class 08",
+    "source_page": "Paxton"
+  },
+  {
+    "character_name": "Millie",
+    "basis_model": "[https://locomotive.fandom.com/wiki/Ruwenhorst_%26_Humbert_No._13_Tabamar Decauville No. 8069 Tabamar]",
+    "source_page": "Millie"
+  },
+  {
+    "character_name": "Philip",
+    "basis_model": "[https://locomotive.fandom.com/wiki/Pennsylvania_Railroad_Class_A6 PRR Class A6]",
+    "source_page": "Philip"
+  },
+  {
+    "character_name": "Merlin",
+    "basis_model": "SR King Arthur Class 783 Sir Gillemere",
+    "source_page": "Merlin"
+  },
+  {
+    "character_name": "Molly",
+    "basis_model": "GER D56/LNER D15 \"Claud Hamilton\"",
+    "source_page": "Molly"
+  },
+  {
+    "character_name": "Nia (T&F)",
+    "basis_model": "KUR ED1/EAR 11 class",
+    "source_page": "Nia (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "Jenny Lind 2-2-2",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "Union Pacific FEF-3",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "Caledonian Railway Class 812/652",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "[https://locomotive.fandom.com/wiki/H.K._Porter_0-6-0ST H.K. Porter 0-6-0ST]",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "PKP 0-8-0T TKp No. 5485",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "* 9P Series",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "Indian Railways Class WDG-3A",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "Patentee-class Adler",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "LNER A1/A3 Pacific",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "LSWR 0298 Class",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "British Rail Class 170",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Minor Locomotive Characters (T&F)",
+    "basis_model": "* GNR Class N2/1",
+    "source_page": "Minor Locomotive Characters (T&F)"
+  },
+  {
+    "character_name": "Natalie",
+    "basis_model": "Bagnall No. 3207 \"Leys\"",
+    "source_page": "Natalie"
+  },
+  {
+    "character_name": "Minor International Characters",
+    "basis_model": "GNR Class N2/1",
+    "source_page": "Minor International Characters"
+  },
+  {
+    "character_name": "Minor International Characters",
+    "basis_model": "GWR 1400 Class",
+    "source_page": "Minor International Characters"
+  },
+  {
+    "character_name": "Minor International Characters",
+    "basis_model": "SPR Type W",
+    "source_page": "Minor International Characters"
+  },
+  {
+    "character_name": "Minor International Characters",
+    "basis_model": "FR 21/K2 class",
+    "source_page": "Minor International Characters"
+  },
+  {
+    "character_name": "Minor International Characters",
+    "basis_model": "LMS Stanier Class 5MT \"Black Five\"",
+    "source_page": "Minor International Characters"
+  },
+  {
+    "character_name": "Minor International Characters",
+    "basis_model": "BR Class 08",
+    "source_page": "Minor International Characters"
+  },
+  {
+    "character_name": "Minor International Characters",
+    "basis_model": "Cowans Sheldon 30 ton breakdown cranes",
+    "source_page": "Minor International Characters"
+  },
+  {
+    "character_name": "Noor Jehan",
+    "basis_model": "IR WDM-2 class",
+    "source_page": "Noor Jehan"
+  },
+  {
+    "character_name": "Percy (T&F)",
+    "basis_model": "Avonside 0-4-0ST",
+    "source_page": "Percy (T&F)"
+  },
+  {
+    "character_name": "Oliver (T&F)",
+    "basis_model": "GWR 1400 Class",
+    "source_page": "Oliver (T&F)"
+  },
+  {
+    "character_name": "Mike (T&F)",
+    "basis_model": "R&ER No. 9 River Mite",
+    "source_page": "Mike (T&F)"
+  },
+  {
+    "character_name": "Sir Handel (T&F)",
+    "basis_model": "TR No. 3 Sir Haydn",
+    "source_page": "Sir Handel (T&F)"
+  },
+  {
+    "character_name": "Rusty (T&F)",
+    "basis_model": "TR No.5 Midlander",
+    "source_page": "Rusty (T&F)"
+  },
+  {
+    "character_name": "Skarloey (T&F)",
+    "basis_model": "TR No. 1 Talyllyn",
+    "source_page": "Skarloey (T&F)"
+  },
+  {
+    "character_name": "Rheneas (T&F)",
+    "basis_model": "TR No. 2 Dolgoch",
+    "source_page": "Rheneas (T&F)"
+  },
+  {
+    "character_name": "Proteus",
+    "basis_model": "TR No.3 Sir Haydn",
+    "source_page": "Proteus"
+  },
+  {
+    "character_name": "Salty (T&F)",
+    "basis_model": "BR Class 07",
+    "source_page": "Salty (T&F)"
+  },
+  {
+    "character_name": "Rex (T&F)",
+    "basis_model": "R&ER No. 7 River Esk",
+    "source_page": "Rex (T&F)"
+  },
+  {
+    "character_name": "Rocky",
+    "basis_model": "Ransomes & Rapier 45-ton steam crane",
+    "source_page": "Rocky"
+  },
+  {
+    "character_name": "Rusty's Ghost Engine",
+    "basis_model": "Fletcher Jennings Class C",
+    "source_page": "Rusty's Ghost Engine"
+  },
+  {
+    "character_name": "Scruff",
+    "basis_model": "Sentinel 100 HP BE Type shunter",
+    "source_page": "Scruff"
+  },
+  {
+    "character_name": "Sidney",
+    "basis_model": "BR Class 08",
+    "source_page": "Sidney"
+  },
+  {
+    "character_name": "Porter",
+    "basis_model": "H.K. Porter 0-6-0ST",
+    "source_page": "Porter"
+  },
+  {
+    "character_name": "Rainhill Trials Locomotives",
+    "basis_model": "Novelty",
+    "source_page": "Rainhill Trials Locomotives"
+  },
+  {
+    "character_name": "Rainhill Trials Locomotives",
+    "basis_model": "Sans Pareil",
+    "source_page": "Rainhill Trials Locomotives"
+  },
+  {
+    "character_name": "Rainhill Trials Locomotives",
+    "basis_model": "Perseverance",
+    "source_page": "Rainhill Trials Locomotives"
+  },
+  {
+    "character_name": "Rainhill Trials Locomotives",
+    "basis_model": "Cycloped",
+    "source_page": "Rainhill Trials Locomotives"
+  },
+  {
+    "character_name": "Samson",
+    "basis_model": "Barclay & Co. No. 214",
+    "source_page": "Samson"
+  },
+  {
+    "character_name": "Ryan",
+    "basis_model": "GNR Class N2/1",
+    "source_page": "Ryan"
+  },
+  {
+    "character_name": "Sam",
+    "basis_model": "Virginian Railway Class AG",
+    "source_page": "Sam"
+  },
+  {
+    "character_name": "Raul",
+    "basis_model": "[https://locomotive.fandom.com/wiki/SPR_Type_W_No._166 SPR Type W No. 166]",
+    "source_page": "Raul"
+  },
+  {
+    "character_name": "Shane",
+    "basis_model": "SAR 520 class",
+    "source_page": "Shane"
+  },
+  {
+    "character_name": "Rajiv",
+    "basis_model": "Fairy Queen",
+    "source_page": "Rajiv"
+  },
+  {
+    "character_name": "Rebecca",
+    "basis_model": "SR West Country/Battle of Britain Class",
+    "source_page": "Rebecca"
+  },
+  {
+    "character_name": "Shankar",
+    "basis_model": "TGM23 class",
+    "source_page": "Shankar"
+  },
+  {
+    "character_name": "S.C. Ruffey (T&F)",
+    "basis_model": "7-Plank Open Wagon",
+    "source_page": "S.C. Ruffey (T&F)"
+  },
+  {
+    "character_name": "Scrap Engines (T&F)",
+    "basis_model": "* LB&SCR E2 class",
+    "source_page": "Scrap Engines (T&F)"
+  },
+  {
+    "character_name": "Rosie (T&F)",
+    "basis_model": "SR USA Class",
+    "source_page": "Rosie (T&F)"
+  },
+  {
+    "character_name": "Smudger",
+    "basis_model": "Fletcher Jennings Class Bb",
+    "source_page": "Smudger"
+  },
+  {
+    "character_name": "Stepney (T&F)",
+    "basis_model": "LB&SCR A1X 55 Stepney",
+    "source_page": "Stepney (T&F)"
+  },
+  {
+    "character_name": "Splatter and Dodge",
+    "basis_model": "BR Class 08",
+    "source_page": "Splatter and Dodge"
+  },
+  {
+    "character_name": "Stanley",
+    "basis_model": "Stewart & Lloyds 16\" 0-6-0ST",
+    "source_page": "Stanley"
+  },
+  {
+    "character_name": "Stafford",
+    "basis_model": "NSR battery-electric No. 1",
+    "source_page": "Stafford"
+  },
+  {
+    "character_name": "Stephen",
+    "basis_model": "Stephenson's Rocket",
+    "source_page": "Stephen"
+  },
+  {
+    "character_name": "Timothy",
+    "basis_model": "Bell Open Cab Oil Burner",
+    "source_page": "Timothy"
+  },
+  {
+    "character_name": "Thomas (T&F)",
+    "basis_model": "LB&SCR E2 class",
+    "source_page": "Thomas (T&F)"
+  },
+  {
+    "character_name": "Slip Coaches (T&F)",
+    "basis_model": "GWR Diagram F16 double-ended Slip Coaches",
+    "source_page": "Slip Coaches (T&F)"
+  },
+  {
+    "character_name": "The Mainland Diesels",
+    "basis_model": "BR Class 08",
+    "source_page": "The Mainland Diesels"
+  },
+  {
+    "character_name": "Theo",
+    "basis_model": "Aveling & Porter TJ Class",
+    "source_page": "Theo"
+  },
+  {
+    "character_name": "The American Diesels",
+    "basis_model": "MSC No. 4002 Arundel Castle",
+    "source_page": "The American Diesels"
+  },
+  {
+    "character_name": "The Chinese Diesel Shunter",
+    "basis_model": "Siemens Eurorunner Series 8000",
+    "source_page": "The Chinese Diesel Shunter"
+  },
+  {
+    "character_name": "Tamika",
+    "basis_model": "SAR SMC Class",
+    "source_page": "Tamika"
+  },
+  {
+    "character_name": "Sonny",
+    "basis_model": "Haydock Foundry Well Tanks",
+    "source_page": "Sonny"
+  },
+  {
+    "character_name": "The Mean Engines",
+    "basis_model": "China Railways ET7",
+    "source_page": "The Mean Engines"
+  },
+  {
+    "character_name": "The Mean Engines",
+    "basis_model": "China Railways RM",
+    "source_page": "The Mean Engines"
+  },
+  {
+    "character_name": "The Mean Engines",
+    "basis_model": "[https://locomotive.fandom.com/wiki/Nacionale_de_Mexico_Class_GR-3 N. de M. GR-3]",
+    "source_page": "The Mean Engines"
+  },
+  {
+    "character_name": "Toby (T&F)",
+    "basis_model": "GER Class C53/LNER J70",
+    "source_page": "Toby (T&F)"
+  },
+  {
+    "character_name": "Slate Trucks (T&F)",
+    "basis_model": "Talyllyn Railway 2-bar slate wagons",
+    "source_page": "Slate Trucks (T&F)"
+  },
+  {
+    "character_name": "Slate Trucks (T&F)",
+    "basis_model": "LNWR 2-ton slate wagons",
+    "source_page": "Slate Trucks (T&F)"
+  },
+  {
+    "character_name": "Slate Trucks (T&F)",
+    "basis_model": "Dinorwic Quarry slate trucks",
+    "source_page": "Slate Trucks (T&F)"
+  },
+  {
+    "character_name": "Slate Trucks (standard gauge)",
+    "basis_model": "Talyllyn Railway slate trucks",
+    "source_page": "Slate Trucks (standard gauge)"
+  },
+  {
+    "character_name": "Troublesome Trucks (T&F)",
+    "basis_model": "7-plank open wagons",
+    "source_page": "Troublesome Trucks (T&F)"
+  },
+  {
+    "character_name": "Troublesome Trucks (T&F)",
+    "basis_model": "NBR Diagram 43/LNER Diagram 77B 10 ton tube wagon",
+    "source_page": "Troublesome Trucks (T&F)"
+  },
+  {
+    "character_name": "Troublesome Trucks (T&F)",
+    "basis_model": "Talyllyn Railway slate trucks",
+    "source_page": "Troublesome Trucks (T&F)"
+  },
+  {
+    "character_name": "Troublesome Trucks (T&F)",
+    "basis_model": "Talyllyn Railway 2-bar slate wagons",
+    "source_page": "Troublesome Trucks (T&F)"
+  },
+  {
+    "character_name": "Victor",
+    "basis_model": "Minaz No. 1173",
+    "source_page": "Victor"
+  },
+  {
+    "character_name": "Vinnie",
+    "basis_model": "Canadian National U-4-a",
+    "source_page": "Vinnie"
+  },
+  {
+    "character_name": "Yong Bao (T&F)",
+    "basis_model": "China Railways RM",
+    "source_page": "Yong Bao (T&F)"
+  },
+  {
+    "character_name": "Whiff (T&F)",
+    "basis_model": "NER No. 66 Aerolite",
+    "source_page": "Whiff (T&F)"
+  },
+  {
+    "character_name": "Trevor (T&F)",
+    "basis_model": "1920s Garrett 4CD traction engine",
+    "source_page": "Trevor (T&F)"
+  },
+  {
+    "character_name": "Troublesome Tankers (T&F)",
+    "basis_model": "14 Ton Fuel Tanker",
+    "source_page": "Troublesome Tankers (T&F)"
+  },
+  {
+    "character_name": "Workshop Engines (T&F)",
+    "basis_model": "* BR Standard Class 6",
+    "source_page": "Workshop Engines (T&F)"
+  },
+  {
+    "character_name": "Workshop Engines (T&F)",
+    "basis_model": "LMS Stanier Class 5 \"Black Five\"",
+    "source_page": "Workshop Engines (T&F)"
+  }
+]

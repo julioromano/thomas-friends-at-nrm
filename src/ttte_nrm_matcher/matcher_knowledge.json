@@ -1,0 +1,28 @@
+{
+  "railway_expansions": {
+    "LNER": "London and North Eastern Railway",
+    "GWR": "Great Western Railway",
+    "LMS": "London Midland and Scottish Railway",
+    "LBSC": "London Brighton and South Coast Railway",
+    "LB&SCR": "London Brighton and South Coast Railway",
+    "SR": "Southern Railway",
+    "BR": "British Railways",
+    "NBR": "North British Railway",
+    "CR": "Caledonian Railway"
+  },
+  "class_exemplar_aliases": {
+    "A4": [
+      "Mallard",
+      "Bittern",
+      "Sir Nigel Gresley",
+      "Dwight D Eisenhower",
+      "Union of South Africa",
+      "Dominion of Canada",
+      "Commonwealth of Australia",
+      "Silver Link"
+    ],
+    "A3": [
+      "Flying Scotsman"
+    ]
+  }
+}

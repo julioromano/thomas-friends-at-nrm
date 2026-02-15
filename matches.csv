@@ -1,0 +1,4 @@
+character_name,basis_model,rolling_stock_title,rolling_stock_id,score,rolling_stock_url,match_reasons
+Spencer,LNER Class A4 Pacific,London & North Eastern Railway steam locomotive 'Mallard',co205732,96.67,,fuzzy=66.7; alias_match=Mallard
+Neville,SR Class Q1 No. 33010,"Southern Railway 0-6-0 Q1 class steam locomotive, No C1",co205798,85.83,,fuzzy=83.3; class_match=Q1; railway_match=southern railway
+Duchess,LMS Coronation Class,"LMS(R) steam locomotive with tender 'Duchess of Hamilton' 4-6-2 Coronation class, No 6229, 1938",co205752,65.0,,fuzzy=100.0; railway_match=london midland and scottish railway
